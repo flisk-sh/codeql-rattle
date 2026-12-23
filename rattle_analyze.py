@@ -17,7 +17,7 @@ import sys
 from urllib.parse import quote
 
 TOOL_NAME = "codeql-rattle"
-TOOL_VERSION = "1.0.2"
+TOOL_VERSION = "1.1.0"
 SARIF_SCHEMA = "https://json.schemastore.org/sarif-2.1.0.json"
 
 DEFAULT_PATTERNS = ["**/*.rt", "**/BUILD.bazel", "**/BUILD"]
